@@ -22,3 +22,4 @@ done
 
 echo "Backup complete: $BACKUP_DIR"
 echo "Ye nayi line hai"
+exit 1
