@@ -1,0 +1,20 @@
+name: Test Backup Script
+
+on: push
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code download karo
+        uses: actions/checkout@v4
+
+      - name: Test files banao
+        run: |
+          echo "pehli file" > a.txt
+          echo "doosri file" > b.txt
+
+      - name: Script chalao
+        run: |
+          chmod +x smart-backup.sh
+          ./smart-backup.sh
