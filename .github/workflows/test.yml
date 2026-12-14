@@ -1,3 +1,4 @@
+
 name: Test Backup Script
 
 on: push
@@ -18,3 +19,10 @@ jobs:
         run: |
           chmod +x smart-backup.sh
           ./smart-backup.sh
+
+
+      - name: Docker image banao
+        run: docker build -t test-backup .
+
+      - name: Docker dabba chalao
+        run: docker run --rm test-backup
